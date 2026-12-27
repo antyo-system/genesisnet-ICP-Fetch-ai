@@ -1,3 +1,6 @@
+> **v1 (NextGen Agents Hackathon 2025 Archive — Fetch.ai × ICP)**  
+> This repository is the archived v1 hackathon prototype. The standalone pure-Python multi-agent continuation (**GenesisNet v2**) is being developed separately without the Web3/ICP layer.
+
 # GenesisNet – Autonomous Network for the AI Data Economy
 
 ![tag:innovationlab](https://img.shields.io/badge/innovationlab-3D8BD3)
@@ -144,7 +147,7 @@ Judges instantly see the _autonomy & decentralization in action_.
 
 This **three-panel cockpit design** ensures clarity and impact:
 
-- **Left (Input)** → **Center (Visual Result)** → **Right (Details)**:contentReference[oaicite:4]{index=4}.  
+- **Left (Input)** → **Center (Visual Result)** → **Right (Details)**.  
   It creates the _“wow” moment_ instantly when judges open the demo.
 
 ---
@@ -198,8 +201,8 @@ Follow these steps to run the project locally. Everything is containerized and s
 
 ### 1. Clone the Repository
 
-`git clone https://github.com/<your-team>/genesisnet.git
-cd genesisnet`
+`git clone https://github.com/antyo-system/genesisnet-ICP-Fetch-ai.git
+cd genesisnet-ICP-Fetch-ai`
 
 2. Start the Backend (Agents + ICP Canisters)
 
